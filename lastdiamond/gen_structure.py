@@ -60,8 +60,11 @@ for x in (2, 6, 10): fill(x, 1, 21, x, 2, 21, "minecraft:air")
 for x in (4, 8, 12):
     for z in range(22, 26): put(x, 1, z, "minecraft:iron_bars"); put(x, 2, z, "minecraft:iron_bars")
 # 6. зал: автоматы, стол крупье, неон на потолке
-for z in range(8, 19, 2): put(1, 1, z, "lastdiamond:slot_machine", {"facing": "east"})
-for z in (8, 12, 16): put(13, 1, z, "lastdiamond:slot_machine", {"facing": "west"})
+for z in (8, 10, 12): put(1, 1, z, "lastdiamond:slot_machine", {"facing": "east"})
+for z in (14, 16): put(1, 1, z, "lastdiamond:plinko_machine", {"facing": "east"})
+for z in (8, 10): put(13, 1, z, "lastdiamond:slot_machine", {"facing": "west"})
+for z in (13, 15): put(13, 1, z, "lastdiamond:blackjack_table", {"facing": "west"})
+put(11, 1, 18, "lastdiamond:roulette_table", {"facing": "north"})
 for x in range(5, 10):
     for z in range(11, 16):
         if x in (5, 9) or z in (11, 15): put(x, 1, z, "minecraft:dark_oak_slab")
@@ -71,6 +74,7 @@ for x in (3, 7, 11):
 # 7. лавка с наградами (x15..21, z7..15)
 for x in range(16, 20): put(x, 1, 11, "minecraft:barrel", {"facing": "up"})
 put(17, 1, 8, "minecraft:lectern", {"facing": "south"})
+put(15, 1, 10, "lastdiamond:cashier_desk", {"facing": "west"})
 loot = Compound({"id": String("minecraft:chest"), "LootTable": String("lastdiamond:chests/casino")})
 put(21, 1, 8, "minecraft:chest", {"facing": "west"}, loot)
 put(21, 1, 9, "minecraft:chest", {"facing": "west"}, Compound({"id": String("minecraft:chest"), "LootTable": String("lastdiamond:chests/casino")}))
